@@ -1,0 +1,8 @@
+{
+  "name": "commit-helper",
+  "description": "帮助编写高质量的 Git commit messages",
+  "version": "1.0.0",
+  "author": {
+    "name": "s"
+  }
+}
