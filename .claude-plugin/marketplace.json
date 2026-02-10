@@ -1,0 +1,31 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "skill-atlas",
+  "description": "我的个人 Claude Code 技能市场 - 自定义 skills、commands 和 agents",
+  "owner": {
+    "name": "s",
+    "email": ""
+  },
+  "plugins": [
+    {
+      "name": "example-plugin",
+      "description": "示例插件，展示如何创建 Claude Code skills",
+      "version": "1.0.0",
+      "author": {
+        "name": "s"
+      },
+      "source": "./plugins/example-plugin",
+      "category": "learning"
+    },
+    {
+      "name": "commit-helper",
+      "description": "帮助编写高质量的 Git commit messages",
+      "version": "1.0.0",
+      "author": {
+        "name": "s"
+      },
+      "source": "./plugins/commit-helper",
+      "category": "productivity"
+    }
+  ]
+}
