@@ -7,7 +7,7 @@
 ```
 skill-atlas/
 ├── .claude-plugin/
-│   └── plugin.json          # Marketplace 元数据
+│   └── marketplace.json     # Marketplace 元数据和插件清单
 ├── plugins/                 # 所有插件存放在这里
 │   └── example-plugin/      # 示例插件
 │       ├── .claude-plugin/
@@ -24,11 +24,13 @@ skill-atlas/
 ### 安装 Marketplace
 
 ```bash
-# 本地开发模式
-claude marketplace add skill-atlas /Users/s/CC/skill-atlas
+# 方式 1: 从 GitHub 安装（推荐）
+claude marketplace add skill-atlas https://github.com/suengx-x/skill-atlas.git
+# 或简写
+claude marketplace add skill-atlas suengx-x/skill-atlas
 
-# 或者推送到 Git 后使用 URL
-claude marketplace add skill-atlas https://github.com/yourusername/skill-atlas.git
+# 方式 2: 本地开发模式
+claude marketplace add skill-atlas /Users/s/CC/skill-atlas
 ```
 
 ### 安装插件
@@ -83,9 +85,23 @@ version: 1.0.0
 Skill 内容...
 EOF
 
-# 4. 提交到 Git
+# 4. 注册到 marketplace.json
+# 编辑 .claude-plugin/marketplace.json，在 plugins 数组中添加：
+{
+  "name": "my-new-plugin",
+  "description": "插件描述",
+  "version": "1.0.0",
+  "author": {
+    "name": "s"
+  },
+  "source": "./plugins/my-new-plugin",
+  "category": "productivity"
+}
+
+# 5. 提交到 Git 并推送
 git add .
 git commit -m "Add my-new-plugin"
+git push origin main
 ```
 
 ## 🔄 工作流
@@ -97,7 +113,8 @@ git commit -m "Add my-new-plugin"
 
 ## 📦 插件列表
 
-- `example-plugin` - 示例插件，演示 skill 的基本结构
+- `example-plugin` - 示例插件，演示 skill 的基本结构（学习类）
+- `commit-helper` - Git commit message 助手（生产力类）
 
 ## 🤝 贡献
 
