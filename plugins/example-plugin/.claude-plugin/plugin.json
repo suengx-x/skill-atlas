@@ -1,0 +1,8 @@
+{
+  "name": "example-plugin",
+  "description": "示例插件，展示如何创建 Claude Code skills",
+  "version": "1.0.0",
+  "author": {
+    "name": "s"
+  }
+}
