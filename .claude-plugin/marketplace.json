@@ -26,6 +26,16 @@
       },
       "source": "./plugins/commit-helper",
       "category": "productivity"
+    },
+    {
+      "name": "nginx-cache-cleaner",
+      "description": "清理客户端域名缓存（DNS、HSTS、浏览器）以便调试 Nginx 配置",
+      "version": "1.0.0",
+      "author": {
+        "name": "s"
+      },
+      "source": "./plugins/nginx-cache-cleaner",
+      "category": "devops"
     }
   ]
 }

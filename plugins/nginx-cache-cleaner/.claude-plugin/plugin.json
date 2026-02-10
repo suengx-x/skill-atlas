@@ -1,0 +1,8 @@
+{
+  "name": "nginx-cache-cleaner",
+  "description": "清理客户端域名缓存（DNS、HSTS、浏览器）以便调试 Nginx 配置",
+  "version": "1.0.0",
+  "author": {
+    "name": "s"
+  }
+}
